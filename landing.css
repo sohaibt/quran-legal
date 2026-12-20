@@ -50,6 +50,7 @@ html[lang="en"] .disp { font-weight: 600; letter-spacing: -.015em; }
 .stores { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; padding-top: 8px; }
 .badge { display: inline-block; border-radius: 10px; }
 .badge img { height: 56px; width: auto; }
+.badge.gp img { height: 83px; margin: -14px -14px; } /* Google's PNG has transparent padding */
 .soon { display: inline-flex; align-items: center; height: 44px; padding: 0 16px; border-radius: 12px; font-size: 14px; font-weight: 500; box-shadow: inset 0 0 0 1.5px var(--line-2); color: var(--ink-2); }
 .hero .soon { box-shadow: inset 0 0 0 1.5px rgba(255,255,255,.35); color: rgba(255,255,255,.88); }
 .hero-phone { height: 440px; display: flex; justify-content: center; overflow: hidden; }
@@ -159,6 +160,7 @@ html[lang="en"] .disp { font-weight: 600; letter-spacing: -.015em; }
   .lead { font-size: 21px; }
   .stores { padding-top: 12px; }
   .badge img { height: 60px; }
+  .badge.gp img { height: 89px; margin: -15px -15px; }
   .soon { height: 60px; padding: 0 18px; border-radius: 14px; font-size: 15px; }
   .hero-phone { height: 600px; }
   .phone { border-radius: 52px; padding: 11px; box-shadow: 0 40px 80px rgba(20,26,38,.28); }
